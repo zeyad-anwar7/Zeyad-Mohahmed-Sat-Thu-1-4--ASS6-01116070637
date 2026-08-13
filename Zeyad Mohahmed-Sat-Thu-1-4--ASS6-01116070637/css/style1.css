@@ -1,0 +1,80 @@
+@media (max-width: 991.98px) {
+  .nav-links {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 0;
+  }
+  .right {
+    padding-top: 0.5rem;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .showcase,
+  .whatwedo,
+  .team,
+  .contact {
+    padding: 2.5rem 0;
+  }
+  .card {
+    aspect-ratio: 16 / 10;
+  }
+  .view-all-btn,
+  .controls {
+    width: 100%;
+  }
+  .hero {
+    padding: 2.5rem 0 3rem;
+    text-align: center;
+  }
+  .hero-text {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .hero-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 575px) {
+  .brand {
+    font-size: 1.2rem;
+  }
+  .arrow-btn {
+    width: 50px;
+    height: 50px;
+  }
+  .contact-form-card {
+    padding: 1.2rem;
+  }
+  .team-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 575px) {
+  .service-card,
+  .service-img-placeholder,
+  .service-image-card img {
+    min-height: 180px;
+    padding: 1.5rem 0.8rem;
+  }
+  .service-card h5 {
+    font-size: 0.92rem;
+  }
+  .service-icon-box {
+    width: 52px;
+    height: 52px;
+  }
+  .service-icon-box i {
+    font-size: 1.4rem;
+  }
+}
